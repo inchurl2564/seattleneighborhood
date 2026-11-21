@@ -1,0 +1,16 @@
+# Files that build the site, not part of it (Cloudflare doesn't publish these)
+.github/
+.gitignore
+.nojekyll
+.assetsignore
+README.md
+*.py
+*.sh
+cache/
+config.json
+data.json
+wiki.json
+template.html
+site_home.html
+site_value.html
+hdr-*.png
