@@ -2,7 +2,7 @@
   "version": 0.6,
   "generator": "Overpass API 0.7.62.11 87bfad18",
   "osm3s": {
-    "timestamp_osm_base": "2026-11-15T21:19:21Z",
+    "timestamp_osm_base": "2026-12-01T12:29:36Z",
     "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
   },
   "elements": [
@@ -1054,11 +1054,13 @@
     "addr:city": "Seattle",
     "addr:housenumber": "1516",
     "addr:postcode": "98122",
+    "addr:state": "WA",
     "addr:street": "11th Avenue",
     "check_date": "2024-10-15",
     "leisure": "fitness_centre",
     "name": "Rain City Fit",
     "opening_hours": "Mo-Su 04:00-24:00",
+    "phone": "+1-206-258-4935",
     "source": "King County GIS;https://www.raincityfit.com/#home",
     "website": "https://www.raincityfit.com"
   }
@@ -1494,8 +1496,11 @@
     "check_date:opening_hours": "2026-10-19",
     "leisure": "fitness_centre",
     "name": "Axtion Club",
+    "opening_hours": "Mo,We 07:00-21:00; Tu,Th 16:30-21:00; Fr 07:00-20:00; Sa,Su 09:00-13:00",
     "opening_hours:signed": "no",
-    "source": "King County GIS;data.seattle.gov"
+    "phone": "+1-206-207-5255",
+    "source": "King County GIS;data.seattle.gov",
+    "website": "https://www.axtionclub.com/"
   }
 },
 {
@@ -1511,7 +1516,7 @@
     "addr:street": "Elliott Avenue",
     "check_date": "2023-09-30",
     "name": "Deep Tissue Sports Massage",
-    "opening_hours": "\"By Appointment\"",
+    "opening_hours": "Th-Su 14:00-19:00",
     "phone": "+1-206-849-2103",
     "shop": "massage",
     "source": "King County GIS;data.seattle.gov",
@@ -1536,7 +1541,28 @@
     "contact:phone": "+1-206-590-7278",
     "contact:website": "https://nwstrong.com/",
     "leisure": "fitness_centre",
-    "name": "Northwest Strong"
+    "name": "Northwest Strong",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 2327652063,
+  "lat": 47.6176125,
+  "lon": -122.3461088,
+  "tags": {
+    "addr:city": "Seattle",
+    "addr:country": "US",
+    "addr:housenumber": "2517",
+    "addr:postcode": "98121",
+    "addr:state": "WA",
+    "addr:street": "5th Avenue",
+    "contact:email": "info@emeraldcitypilates.com",
+    "contact:phone": "+1-206-992-4814",
+    "contact:website": "https://emeraldcitypilates.com/",
+    "leisure": "fitness_centre",
+    "name": "Emerald City Pilates",
+    "opening_hours": "Mo 08:00-20:30; Tu-Th 07:00-20:30; Fr 07:00-18:00; Sa-Su closed"
   }
 },
 {
@@ -1629,6 +1655,7 @@
     "check_date": "2026-07-21",
     "check_date:opening_hours": "2026-07-21",
     "name": "Elements Massage",
+    "opening_hours": "Mo-Su 08:00-21:30",
     "opening_hours:signed": "no",
     "phone": "+1-206-632-8300",
     "shop": "massage",
@@ -1728,7 +1755,8 @@
     "amenity": "spa",
     "check_date": "2024-05-27",
     "name": "Mildred+Gertrude",
-    "source": "King County GIS;data.seattle.gov"
+    "source": "King County GIS;data.seattle.gov",
+    "website": "https://www.mildredandgertrude.com/"
   }
 },
 {
@@ -2066,8 +2094,10 @@
     "amenity": "spa",
     "check_date": "2025-04-01",
     "name": "Swing",
+    "opening_hours": "Tu,Fr-Sa 11:30-19:05; We 10:30-18:15; Th 09:00-16:50",
     "shop": "beauty",
-    "source": "King County GIS;data.seattle.gov"
+    "source": "King County GIS;data.seattle.gov",
+    "website": "https://www.swing25.com/"
   }
 },
 {
@@ -3331,7 +3361,7 @@
     "addr:street": "West Crockett Street",
     "brand": "Massage Envy",
     "brand:wikidata": "Q10327170",
-    "check_date": "2024-05-08",
+    "check_date": "2026-11-20",
     "name": "Massage Envy",
     "opening_hours": "Mo-Fr 08:00-20:00; Sa-Su 09:00-18:00",
     "shop": "massage",
@@ -5483,7 +5513,8 @@
     "opening_hours": "10:00-22:00",
     "phone": "+1-206-724-6170",
     "shop": "massage",
-    "source": "King County GIS;data.seattle.gov"
+    "source": "King County GIS;data.seattle.gov",
+    "website": "https://evergreentreemassage.com/"
   }
 },
 {
@@ -5717,7 +5748,8 @@
     "lgbtq": "welcome",
     "lgbtq:signed": "yes",
     "name": "RCF Barbell Club",
-    "opening_hours": "24/7"
+    "opening_hours": "24/7",
+    "website": "https://www.rcfbarbellclub.com/"
   }
 },
 {
@@ -5994,20 +6026,6 @@
     "phone": "+1-206-880-7880",
     "sport": "cycling",
     "website": "https://www.soul-cycle.com/"
-  }
-},
-{
-  "type": "node",
-  "id": 5599290821,
-  "lat": 47.6176196,
-  "lon": -122.3461055,
-  "tags": {
-    "addr:housenumber": "2517",
-    "addr:state": "WA",
-    "leisure": "fitness_centre",
-    "name": "Emerald City Pilates",
-    "phone": "+1-206-992-4814",
-    "website": "emeraldcitypilates.com"
   }
 },
 {
@@ -8463,8 +8481,10 @@
     "addr:street": "Greenwood Avenue North",
     "check_date": "2023-08-06",
     "name": "Best Health Asia Massage",
+    "opening_hours": "Mo-Su 10:00-22:00",
     "phone": "+1-425-599-0459",
-    "shop": "massage"
+    "shop": "massage",
+    "website": "https://www.healthasiamassage.com/"
   }
 },
 {
@@ -9018,6 +9038,7 @@
     "addr:unit": "1",
     "check_date": "2024-07-13",
     "name": "Justine Massages",
+    "opening_hours": "Tu 10:00-16:00; Fr 12:00-19:00; We,Sa \"by appointment\"",
     "phone": "+1-206-734-8681",
     "shop": "massage",
     "website": "https://justinemassages.com"
@@ -9297,13 +9318,16 @@
   "lat": 47.6170363,
   "lon": -122.3312457,
   "tags": {
+    "addr:city": "Seattle",
     "addr:housenumber": "1823",
+    "addr:postcode": "98101",
+    "addr:state": "WA",
     "addr:street": "Minor Avenue",
     "addr:unit": "101",
     "check_date": "2026-10-13",
     "leisure": "fitness_centre",
     "name": "SHRED415",
-    "opening_hours": "Sa-Su 08:30-12:30; Mo 06:00-19:30; Tu,Th 05:30-19:30; We 06:00-19:30; Fr 06:00-18:30",
+    "opening_hours": "Mo,We 06:00-19:30; Tu,Th 05:30-19:30; Fr 06:00-18:30; Sa,Su 08:30-12:30",
     "phone": "+1-206-402-5242",
     "sport": "hiit",
     "website": "https://shred415.com/locations/seattle/"
@@ -9401,15 +9425,17 @@
   "lat": 47.6134662,
   "lon": -122.3170221,
   "tags": {
+    "addr:city": "Seattle",
     "addr:housenumber": "1415",
     "addr:postcode": "98122",
+    "addr:state": "WA",
     "addr:street": "12th Avenue",
     "check_date": "2026-06-15",
     "internet_access": "no",
     "leisure": "fitness_centre",
     "name": "Foundation CrossFit",
-    "opening_hours": "Su 10:00-12:00; Mo-Th 06:00-20:30; Fr 06:00-19:30; Sa 09:00-13:00",
-    "phone": "+1-206-414-9348",
+    "opening_hours": "Mo-Th 06:00-20:30; Fr 06:00-19:30; Sa 09:00-12:00; Su 10:00-13:00",
+    "phone": "+1-206-299-0225",
     "website": "https://foundationcrossfit.com/",
     "wheelchair": "limited"
   }
@@ -10961,8 +10987,10 @@
     "building": "yes",
     "check_date": "2024-09-14",
     "name": "Lomi Spa",
+    "opening_hours": "Mo-Su 09:00-22:00",
     "shop": "massage",
-    "source": "King County GIS;data.seattle.gov"
+    "source": "King County GIS;data.seattle.gov",
+    "website": "https://lomiaisanmassagespa.com/"
   }
 },
 {
@@ -11028,7 +11056,8 @@
     "contact:youtube": "https://www.youtube.com/channel/UCehwS1vKPvJPFMEaNyQ1BVg",
     "name": "Champion Massage Therapy",
     "opening_hours": "Mo-Su 10:00-22:00",
-    "shop": "massage"
+    "shop": "massage",
+    "website": "https://championmassageseattle.com/"
   }
 },
 {
@@ -11346,7 +11375,7 @@
     "addr:street": "North 10th Street",
     "addr:unit": "B",
     "beauty": "spa",
-    "check_date": "2024-02-22",
+    "check_date": "2026-11-25",
     "indoor": "room",
     "level": "0",
     "name": "Float Seattle",
@@ -11858,7 +11887,7 @@
     "opening_hours": "Mo-Th 06:00-21:00; Fr 06:00-20:00; Sa 08:30-14:30; Su 08:30-14:30",
     "phone": "+1-425-362-6956",
     "room": "fitness_centre",
-    "sport": "yoga;pilates;barre;bootcamp;trx;total_resistance_exercises;boxing;hiit;high-intensity_interval_training",
+    "sport": "yoga;barre;boxing;pilates",
     "website": "https://trufusion.com/bellevue"
   }
 },
